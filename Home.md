@@ -5,8 +5,7 @@ Timeline#
 May 20 - June 12
 Community Bonding Period | GSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects
 
-June 13
-Coding officially begins!
+June 13 - Coding officially begins!
 
 July 25 - 18:00 UTC
 Mentors and GSoC contributors can begin submitting Phase 1 evaluations

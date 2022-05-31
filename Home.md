@@ -1,6 +1,6 @@
 Welcome to the editor-guide wiki!
 
-Timeline# 
+# Timeline
 
 May 20 - June 12
 Community Bonding Period | GSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects

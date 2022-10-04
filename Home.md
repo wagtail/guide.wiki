@@ -1,9 +1,10 @@
-Welcome to the editor-guide wiki!
+Welcome to the wiki!
 
-# Project plan
-[Google sheet here.](https://docs.google.com/spreadsheets/d/1xNA9G2w_8C3IRoeKNZZiQCTJBr7RyVGMPVIBKZVYXxQ/edit#gid=0)
+## About
 
-# GSoC Timeline
+This project initially started as part of [Google Summer of Code 2022](https://wagtail.org/blog/google-summer-of-code-wagtail-editor-guide/).
+
+### GSoC Timeline
 
 May 20 - June 12
 Community Bonding Period | GSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects
